@@ -298,7 +298,7 @@ nav.scrolled {
 .hero-tagline {
   font-family: var(--font-display);
   font-size: 15px;
-  letter-spacing: 0.35em;
+  letter-spacing: 0.22em;
   color: var(--sand);
   text-transform: uppercase;
   margin-bottom: 3rem;
@@ -1771,7 +1771,7 @@ background-color: var(--cream);
   /* ── FINE-TUNED TYPOGRAPHY SCALING FOR SMALL SCREENS ── */
   .hero-tagline {
     font-size: 12px;
-    letter-spacing: 0.25em;
+    letter-spacing: 0.16em;
   }
 
   .reserve-sub {
